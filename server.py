@@ -13,9 +13,7 @@ from toolkit.dnsrecon import ExecDNSRecon
 from toolkit.sherlock import ExecSherlock
 
 # Create server
-mcp = FastMCP(name="HydraΜCP",
-    version="0.1.0"
-)
+mcp = FastMCP("HydraΜCP")
 
 
 @mcp.tool()
@@ -109,5 +107,9 @@ def SherlockScanner(
     return ExecSherlock(usernames)
 
 
-if __name__ == "__main__":
+def main():
+    """Main entry point for the MCP server."""
     mcp.run(transport="stdio")
+
+if __name__ == "__main__":
+    main()

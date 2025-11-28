@@ -1,0 +1,17 @@
+[2025-11-28 14:40:55] [STARTED] 开始处理项目: mcp-hydra
+[2025-11-28 14:40:55] [✅] 获取项目信息: https://github.com/happyhackingspace/mcp-hydra
+[2025-11-28 14:40:55] [✅] Fork完成: https://github.com/iflow-mcp/mcp-hydra
+[2025-11-28 14:40:55] [✅] 克隆完成: /Users/hanyepeng/Desktop/Code库/auto-L1-13/auto-mcp-upload/data/mcp-hydra
+[2025-11-28 14:40:55] [✅] 阅读分析项目结构: Python项目，使用FastMCP协议
+[2025-11-28 14:40:55] [INFO] 项目类型: Python FastMCP项目
+[2025-11-28 14:40:55] [INFO] 入口文件: server.py
+[2025-11-28 14:40:55] [INFO] 工具数量: 9个安全工具
+[2025-11-28 14:40:55] [✅] 修改配置文件: 创建了pyproject.toml，添加了main函数
+[2025-11-28 14:40:55] [INFO] 项目名称: iflow-mcp_mcp-hydra
+[2025-11-28 14:40:55] [INFO] 入口点: mcp-hydra = "server:main"
+[2025-11-28 14:40:55] [✅] 构建项目: 构建成功，生成了wheel文件
+[2025-11-28 14:40:55] [INFO] 构建输出: dist/iflow_mcp_mcp_hydra-0.1.0-py3-none-any.whl
+[2025-11-28 14:40:55] [✅] 本地测试MCP服务器: FastMCP测试成功，9个工具可用
+[2025-11-28 14:40:55] [INFO] 测试结果: ✅ FastMCP测试成功！服务器可以正常工作
+[2025-11-28 14:40:55] [INFO] 工具列表: ZmapScanner, WPScanScanner, HoleheScanner, NmapScanner, SqlmapScanner, OcrScanner, Sublist3rScanner, DNSReconScanner, SherlockScanner
+[2025-11-28 14:40:55] [IN_PROGRESS] 创建并推送iflow分支
